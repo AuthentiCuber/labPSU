@@ -1,0 +1,181 @@
+(footprint "2512-SMD-Resistor"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "2512 SMD resistor")
+	(tags "Resistor")
+	(property "Reference" "R**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "4cbcaf02-e5d7-4b08-a922-3c39305f9561")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "TLRP3A20CR100FTE"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1ea68266-0b72-4529-9d59-562c73a455bb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7F1773449-4%7FB%7Fpdf%7FEnglish%7FENG_DS_1773449-4_B.pdf%7F2176467-1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7b78475c-4d2e-40a0-8405-2ea99a6f2e20")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "2512 SMD resistor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0af1e4fd-bb82-42d6-b818-b836fed65f42")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start 0 -1.5)
+		(end 0 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6cc82c0-af57-44f7-83f1-6431032313b4")
+	)
+	(fp_line
+		(start -3.925 -2)
+		(end 3.925 -2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c8853e0b-cf66-459d-b3ce-02140befe412")
+	)
+	(fp_line
+		(start -3.925 2)
+		(end -3.925 -2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8f2aff1a-b049-4dd6-be34-898a76e4dcd9")
+	)
+	(fp_line
+		(start 3.925 -2)
+		(end 3.925 2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f207d9c9-85cc-49b9-93d7-d1e7c47f15f6")
+	)
+	(fp_line
+		(start 3.925 2)
+		(end -3.925 2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c0e1ceb0-c8dc-4737-abdb-91adf7787474")
+	)
+	(fp_line
+		(start -3.2 -1.6)
+		(end 3.2 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "acc5e16a-e936-4c25-a5d2-0672ee1e20b3")
+	)
+	(fp_line
+		(start -3.2 1.6)
+		(end -3.2 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e8a43e5f-676e-4725-9447-de1f9b46a499")
+	)
+	(fp_line
+		(start 3.2 -1.6)
+		(end 3.2 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9399218c-2af0-4c7e-8a91-dcaa07697ee4")
+	)
+	(fp_line
+		(start 3.2 1.6)
+		(end -3.2 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0f4576d5-746f-4cb9-adf3-10090b25ffbc")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "9d471efe-12e9-4b30-b0a6-2d8b67a06023")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.85 0)
+		(size 1.65 3.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "891ed2b1-4aed-4c58-8d01-62593f6eaf5b")
+	)
+	(pad "2" smd rect
+		(at 2.85 0)
+		(size 1.65 3.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "86c05b0a-244e-451d-81cd-6c690ddeed95")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/3DModels/CRM2512-JX-R100ELF.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

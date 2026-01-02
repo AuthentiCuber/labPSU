@@ -1,0 +1,351 @@
+(footprint "PTV09A-2-Potentiometer"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "PTV09A-2 right-angle PCB mount potentiometer")
+	(tags "Variable Resistor Potentiometer")
+	(property "Reference" "VR**"
+		(at 2.5 5.85 0)
+		(layer "F.SilkS")
+		(uuid "2facd625-a0bb-4e71-a28e-8531581ea55b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "PTV09A-2-Potentiometer"
+		(at 2.5 5.85 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7f7c4677-0e51-43ef-a02b-f0acaf2475be")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://nz.mouser.com/datasheet/3/40/1/ptv09.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78327bef-0569-4334-9ffb-cf403a93a232")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "PTV09A-2 right-angle PCB mount potentiometer"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "214f7efb-d79f-4372-81e1-15f770c54247")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -3.7 0)
+		(end -3.7 0)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5050d4ff-c8b1-49a5-8685-decc69260fe3")
+	)
+	(fp_line
+		(start -3.5 0)
+		(end -3.5 0)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3eb14231-6c79-4d1a-9f80-720ab13022ac")
+	)
+	(fp_line
+		(start -2.35 0)
+		(end -2.35 4.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "22eefe5e-d213-41d3-9962-c39fc3d387b2")
+	)
+	(fp_line
+		(start -2.35 4.7)
+		(end 7.35 4.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "943e5520-2484-4f44-958c-d1bbef88a5f4")
+	)
+	(fp_line
+		(start 7.35 4.7)
+		(end 7.35 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "947b48f9-4a23-4798-82b0-b156ccc7f196")
+	)
+	(fp_arc
+		(start -3.7 0)
+		(mid -3.6 -0.1)
+		(end -3.5 0)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11872c3c-7d08-4052-9dec-aa0f5629fd5c")
+	)
+	(fp_arc
+		(start -3.5 0)
+		(mid -3.6 0.1)
+		(end -3.7 0)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5dc94d1e-2475-43f8-a142-57e0139900a6")
+	)
+	(fp_line
+		(start -5.84 -6.7)
+		(end 10.84 -6.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f6d38bc4-51bd-4ee0-b647-fc792a851174")
+	)
+	(fp_line
+		(start -5.84 18.4)
+		(end -5.84 -6.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "19b838b5-6d1b-48b7-89bd-4c1ce8ee00cb")
+	)
+	(fp_line
+		(start 10.84 -6.7)
+		(end 10.84 18.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e3173760-fea8-440f-9b43-b855474775cf")
+	)
+	(fp_line
+		(start 10.84 18.4)
+		(end -5.84 18.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dec3fb49-a16b-4843-8143-bc42dfb4d624")
+	)
+	(fp_line
+		(start -2.35 -5.7)
+		(end 7.35 -5.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9647ad98-16df-4773-a8d5-272fe2a35986")
+	)
+	(fp_line
+		(start -2.35 4.7)
+		(end -2.35 -5.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ddc3abeb-16e1-48ce-9486-45f2a58904c8")
+	)
+	(fp_line
+		(start 0.7 8.4)
+		(end 0.7 4.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c44e1801-1f12-4e02-9729-4cf95b071ac5")
+	)
+	(fp_line
+		(start 1.3 8.4)
+		(end 0.7 8.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7e28e809-520e-47d0-88bb-cbd241a01f9d")
+	)
+	(fp_line
+		(start 1.3 17.1)
+		(end 1.3 8.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ec3f0b2b-ceba-41bc-b946-a2747998b192")
+	)
+	(fp_line
+		(start 1.6 17.4)
+		(end 1.3 17.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ac4d1095-f4d0-4817-91eb-30aa6053a346")
+	)
+	(fp_line
+		(start 3.7 17.4)
+		(end 1.6 17.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4651cb12-9aa7-4365-b0af-f92a91858a19")
+	)
+	(fp_line
+		(start 4 4.7)
+		(end 4 17)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1f28ccad-bc5d-4017-9ed0-cbd8abc48d46")
+	)
+	(fp_line
+		(start 4 17)
+		(end 3.7 17.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e27b82d7-9538-4813-9829-60dbd3f391ee")
+	)
+	(fp_line
+		(start 4 17.1)
+		(end 1.3 17.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4d5d32ed-1083-4d75-a410-05981179edd0")
+	)
+	(fp_line
+		(start 7.35 -5.7)
+		(end 7.35 4.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1a40baf8-74f5-43f6-af29-07c45903bcdc")
+	)
+	(fp_line
+		(start 7.35 4.7)
+		(end -2.35 4.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "160cd26c-5cb2-4e09-92db-c4713a765370")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.5 5.85 0)
+		(layer "F.Fab")
+		(uuid "57fd3ac1-f37d-4aa8-b1f5-4944a4d521e6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "69bff43f-4d41-4498-9796-df86a0293f88")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dd28b201-8cb1-4f1f-9e4c-03e01351f54e")
+	)
+	(pad "3" thru_hole circle
+		(at 5 0)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cea204ff-9275-477d-aeae-a303729d1433")
+	)
+	(pad "MH1" thru_hole circle
+		(at -2.5 -3.3)
+		(size 4.68 4.68)
+		(drill 3.12)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9d29b8d4-42a0-4d88-908e-3c3bcb5e8e58")
+	)
+	(pad "MH2" thru_hole circle
+		(at 7.5 -3.3)
+		(size 4.68 4.68)
+		(drill 3.12)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b046c76e-7b2a-45f2-84e1-faa255f8aa4b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/3DModels/PTV09A-2020F-B502.stp"
+		(offset
+			(xyz 2.5 -3.1 10)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 -0)
+		)
+	)
+)
