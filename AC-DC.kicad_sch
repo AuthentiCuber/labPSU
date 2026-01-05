@@ -6,8 +6,8 @@
 	(paper "A5")
 	(title_block
 		(title "AC-DC Conversion")
-		(date "91-11-2025")
-		(rev "4.1")
+		(date "05/1/2026")
+		(rev "4.1.1")
 		(company "Harrison O'Reibow")
 	)
 	(lib_symbols

@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Regulated Linear PSU")
-		(date "91-11-2025")
-		(rev "4.1")
+		(date "05/1/2026")
+		(rev "4.1.1")
 		(company "Harrison O'Reibow")
 		(comment 1 "1.25-12V output")
 		(comment 2 "Max 1A")
@@ -8990,7 +8990,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "669ecd3e-a96a-46b4-91dc-2163cba219d0")
-		(property "Reference" "RV3"
+		(property "Reference" "RV2"
 			(at 114.3 123.19 0)
 			(effects
 				(font
@@ -9006,7 +9006,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:PTV09A2020FB502"
+		(property "Footprint" "footprints:PTV09A-2-Potentiometer"
 			(at 121.92 123.19 0)
 			(effects
 				(font
@@ -9024,7 +9024,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
+		(property "Description" "PTV09A-2 right-angle PCB mount potentiometer"
 			(at 121.92 123.19 0)
 			(effects
 				(font
@@ -9045,7 +9045,7 @@
 		(instances
 			(project ""
 				(path "/d5285e58-adeb-4fe7-b026-ec8643f2cfb8"
-					(reference "RV3")
+					(reference "RV2")
 					(unit 1)
 				)
 			)
@@ -9070,7 +9070,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "S3N"
+		(property "Value" "S3n"
 			(at 234.95 80.0099 90)
 			(effects
 				(font
@@ -9079,7 +9079,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "footprints:DIOM8059X265N"
+		(property "Footprint" "footprints:S3N"
 			(at 241.935 78.74 0)
 			(effects
 				(font
@@ -9097,7 +9097,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "General purpose 3A 1200V surface mount rectifier"
+		(property "Description" "SMD rectifier diode"
 			(at 237.49 78.74 0)
 			(effects
 				(font
@@ -9167,7 +9167,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "footprints:RESC6432X90N"
+		(property "Footprint" "footprints:2512-SMD-Resistor"
 			(at 168.402 156.21 90)
 			(effects
 				(font
@@ -9185,7 +9185,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "2512 SMD resistor"
 			(at 170.18 156.21 0)
 			(effects
 				(font
@@ -9497,7 +9497,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77bbb8f7-e2ca-46d7-9c94-42101b97b1dc")
-		(property "Reference" "J4"
+		(property "Reference" "J2"
 			(at 250.19 77.4699 0)
 			(effects
 				(font
@@ -9560,7 +9560,7 @@
 		(instances
 			(project ""
 				(path "/d5285e58-adeb-4fe7-b026-ec8643f2cfb8"
-					(reference "J4")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -9750,7 +9750,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "footprints:Wakefield Thermal 657"
+		(property "Footprint" "footprints:Wakefield-Thermal-657"
 			(at 162.56 103.8352 0)
 			(effects
 				(font
@@ -9768,7 +9768,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Heatsink"
+		(property "Description" "PCB Mount heatsink, TO-220,  63.5H 41.9W 25.4D"
 			(at 162.56 104.14 0)
 			(effects
 				(font
@@ -10708,7 +10708,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c34c688e-21a6-47aa-a9fd-1f18ba83cab9")
-		(property "Reference" "J6"
+		(property "Reference" "J3"
 			(at 247.65 123.698 0)
 			(effects
 				(font
@@ -10766,7 +10766,7 @@
 		(instances
 			(project ""
 				(path "/d5285e58-adeb-4fe7-b026-ec8643f2cfb8"
-					(reference "J6")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -10849,7 +10849,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c87fcbb3-465d-403b-896d-05ff7d11ed53")
-		(property "Reference" "RV2"
+		(property "Reference" "RV1"
 			(at 73.66 88.9 0)
 			(effects
 				(font
@@ -10865,7 +10865,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:PTV09A2020FB502"
+		(property "Footprint" "footprints:PTV09A-2-Potentiometer"
 			(at 66.04 90.17 0)
 			(effects
 				(font
@@ -10883,7 +10883,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Potentiometer"
+		(property "Description" "PTV09A-2 right-angle PCB mount potentiometer"
 			(at 66.04 90.17 0)
 			(effects
 				(font
@@ -10904,7 +10904,7 @@
 		(instances
 			(project "PSU"
 				(path "/d5285e58-adeb-4fe7-b026-ec8643f2cfb8"
-					(reference "RV2")
+					(reference "RV1")
 					(unit 1)
 				)
 			)
@@ -10919,7 +10919,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "c952ae8f-77a0-40f3-a9a9-8531c1874658")
-		(property "Reference" "RV1"
+		(property "Reference" "RV90"
 			(at 92.71 31.9432 0)
 			(effects
 				(font
@@ -10982,7 +10982,7 @@
 		(instances
 			(project ""
 				(path "/d5285e58-adeb-4fe7-b026-ec8643f2cfb8"
-					(reference "RV1")
+					(reference "RV90")
 					(unit 1)
 				)
 			)
@@ -11166,7 +11166,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 134.62 144.018 90)
 			(effects
 				(font
@@ -11175,7 +11175,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 134.62 142.24 0)
 			(effects
 				(font
@@ -11184,7 +11184,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 134.62 142.24 0)
 			(effects
 				(font
@@ -11352,7 +11352,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e6f3c358-832e-4119-b609-c4dffaeddf49")
-		(property "Reference" "J3"
+		(property "Reference" "J1"
 			(at 180.34 25.4 0)
 			(effects
 				(font
@@ -11413,7 +11413,7 @@
 		(instances
 			(project "PSU"
 				(path "/d5285e58-adeb-4fe7-b026-ec8643f2cfb8"
-					(reference "J3")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -11579,7 +11579,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "footprints:Wakefield Thermal 657"
+		(property "Footprint" "footprints:Wakefield-Thermal-657"
 			(at 22.86 91.1352 0)
 			(effects
 				(font
@@ -11597,7 +11597,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Heatsink"
+		(property "Description" "PCB Mount heatsink, TO-220,  63.5H 41.9W 25.4D"
 			(at 22.86 91.44 0)
 			(effects
 				(font
