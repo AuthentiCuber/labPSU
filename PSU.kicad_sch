@@ -4684,7 +4684,7 @@
 		)
 		(uuid "32da52b6-e46a-4c0b-81fe-24cfad930364")
 	)
-	(text "12.5VAC"
+	(text "15VAC"
 		(exclude_from_sim no)
 		(at 132.08 25.4 0)
 		(effects
@@ -4724,6 +4724,17 @@
 			(justify left top)
 		)
 		(uuid "b095a23b-fa1c-46bb-ae71-d94320a547cf")
+	)
+	(text "Ranges from about 18V at no load\ndown to around 16V at full load"
+		(exclude_from_sim no)
+		(at 232.41 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b5fed96c-05ff-41e9-bc94-cc3a975e21ed")
 	)
 	(text "Not on board"
 		(exclude_from_sim no)
@@ -7238,7 +7249,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+18V"
 			(at 99.06 99.06 0)
 			(effects
 				(font
@@ -7460,7 +7471,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+18V"
 			(at 22.86 60.96 0)
 			(effects
 				(font
@@ -8656,7 +8667,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+18V"
 			(at 106.68 78.74 0)
 			(effects
 				(font
@@ -8789,7 +8800,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+18V"
 			(at 228.6 22.86 0)
 			(effects
 				(font
@@ -9440,7 +9451,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+18V"
 			(at 114.3 157.48 0)
 			(effects
 				(font
@@ -11227,7 +11238,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+18V"
 			(at 240.03 121.92 0)
 			(effects
 				(font
@@ -11505,7 +11516,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+15V"
+		(property "Value" "+18V"
 			(at 157.48 157.48 0)
 			(effects
 				(font
@@ -12133,9 +12144,9 @@
 				(justify right)
 			)
 		)
-		(pin "12.5VAC" input
+		(pin "15VAC" input
 			(at 195.58 33.02 180)
-			(uuid "9144cb31-3385-48e6-a96a-e0a8775247da")
+			(uuid "efa5a96f-42e3-422e-b183-9a79a21cc658")
 			(effects
 				(font
 					(size 1.27 1.27)

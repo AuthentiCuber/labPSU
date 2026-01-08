@@ -11,3 +11,11 @@ and this project adheres to the [hardware adaptation](https://www.maskset.net/bl
 
 - R9 footprint to fit 1/4 watt package
 - Reference designators of potentiometers and connectors updated
+
+
+## v4.1.2 - 08/01/2026
+
+### Changed
+
+- Move mosfet heatsink to make mounting bolt hole more accessable
+- Change transformer secondary to 15VAC to give the voltage regulator the required headroom

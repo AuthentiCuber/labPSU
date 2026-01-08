@@ -1589,7 +1589,7 @@
 		)
 		(uuid "fbe6c5c4-e8b6-41e8-b0dd-76f2aa6eddff")
 	)
-	(hierarchical_label "12.5VAC"
+	(hierarchical_label "15VAC"
 		(shape input)
 		(at 43.18 60.96 180)
 		(effects
